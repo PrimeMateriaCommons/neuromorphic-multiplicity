@@ -1,0 +1,13 @@
+# Build and compiler artifact outputs
+/.lexlean/
+/.prism/
+/.lake/
+target/
+__pycache__/
+*.pyc
+*.pyo
+
+# Timestamped reports archive (keep latest paired reports tracked)
+reports/*_20*.md
+reports/*_20*.json
+reports/logs/*.log

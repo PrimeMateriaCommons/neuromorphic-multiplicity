@@ -1,0 +1,12 @@
+[package]
+name = "prismnm-rust"
+version = "0.1.0"
+edition = "2021"
+description = "Neuromorphic Multiplicity Native Substrate compiled via PrismΞX stage1 compiler"
+
+[workspace]
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]

@@ -1,0 +1,88 @@
+\begin{lexlean}{NeuromorphicMultiplicity}
+\useglossary{lexlean.std.bool@1.2.0}
+\useglossary{lexlean.std.nat@1.2.0}
+\useglossary{prism.arch@1.0.0}
+\useglossary{prism.qual@1.0.0}
+\useglossary{prism.sec@1.0.0}
+\title{Boolean}
+\begin{semanticmodule}
+
+inductive{
+  name: ComputeMode,
+  type_parameters: [],
+  parameters: [],
+  constructors: [
+    {name: TropicalACS, fields: []},
+    {name: PrimeFactorized, fields: []},
+    {name: SpikingLoihi, fields: []},
+    {name: MemristiveCrossbar, fields: []}
+  ]
+}
+
+inductive{
+  name: AdmissibilityState,
+  type_parameters: [],
+  parameters: [],
+  constructors: [
+    {name: VisibleEmpirical, fields: []},
+    {name: DualShadow, fields: []},
+    {name: RefusalHalt, fields: []}
+  ]
+}
+
+structure{
+  name: NeuronProfile,
+  type_parameters: [],
+  parameters: [],
+  fields: [
+    {name: primeIndex, type: Nat},
+    {name: activeFiring, type: Bool},
+    {name: synapticEnergyPicojoules, type: Nat},
+    {name: spectralNormBudget, type: Nat}
+  ]
+}
+
+definition{
+  name: isTropicalACS,
+  parameters: [mode : ComputeMode],
+  result: Bool,
+  body: (match mode
+    | ComputeMode.TropicalACS => true
+    | ComputeMode.PrimeFactorized => false
+    | ComputeMode.SpikingLoihi => false
+    | ComputeMode.MemristiveCrossbar => false)
+}
+
+definition{
+  name: isRefusalState,
+  parameters: [st : AdmissibilityState],
+  result: Bool,
+  body: (match st
+    | AdmissibilityState.VisibleEmpirical => false
+    | AdmissibilityState.DualShadow => false
+    | AdmissibilityState.RefusalHalt => true)
+}
+
+definition{
+  name: firingStateMultiplicity,
+  parameters: [primeIndex : Nat, activeFiring : Bool],
+  result: Bool,
+  body: activeFiring
+}
+
+definition{
+  name: engineConstant,
+  parameters: [],
+  result: Nat,
+  body: (prim multiply 1 2 : Nat)
+}
+
+theorem{
+  name: engine_constant_is_two,
+  parameters: [],
+  statement: ((engineConstant) = 2),
+  proof: decide{}
+}
+
+\end{semanticmodule}
+\end{lexlean}

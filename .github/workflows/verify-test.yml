@@ -1,0 +1,60 @@
+name: Neuromorphic Multiplicity Verification & Benchmarks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify-and-benchmark:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+
+      - name: Install Python dependencies
+        run: pip install numpy
+
+      - name: Setup Lean 4 Toolchain
+        uses: leanprover/lean-action@v1
+        with:
+          lean-version: 'leanprover/lean4:v4.32.2'
+
+      - name: Setup Node & PrismPM
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install PrismPM & LexLean
+        run: |
+          npm install -g prismpm@0.5.0 || true
+
+      - name: Execute 5-Plane Verification & Benchmarks
+        run: ./run-tests.sh
+
+      - name: Publish Step Summary
+        if: always()
+        run: |
+          if [ -f reports/TEST_REPORT_LATEST.md ]; then
+            cat reports/TEST_REPORT_LATEST.md >> $GITHUB_STEP_SUMMARY
+          fi
+
+      - name: Upload Verification & Benchmark Telemetry
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: neuromorphic-telemetry
+          path: reports/
+          retention-days: 30

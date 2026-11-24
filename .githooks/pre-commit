@@ -1,0 +1,22 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+echo "========================================================================"
+echo "Neuromorphic Multiplicity Pre-Commit Quality Gate"
+echo "Running 5-Plane Verification & Stress Benchmark Pipeline..."
+echo "========================================================================"
+
+REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+cd "${REPO_ROOT}"
+
+if ! ./run-tests.sh; then
+    echo "::error::Pre-commit verification failed! Please resolve violations before committing."
+    exit 1
+fi
+
+echo "Staging updated reports and telemetry into git..."
+git add reports/TEST_REPORT_LATEST.md reports/test_report_latest.json \
+        reports/BENCHMARK_REPORT_LATEST.md reports/benchmark_report_latest.json 2>/dev/null || true
+
+echo "Pre-commit quality gate verified successfully."
+exit 0

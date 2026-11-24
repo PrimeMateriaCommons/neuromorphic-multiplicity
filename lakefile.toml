@@ -1,0 +1,6 @@
+name = "NeuromorphicMultiplicity"
+version = "0.1.0"
+defaultTargets = ["NeuromorphicMultiplicity"]
+
+[[lean_lib]]
+name = "NeuromorphicMultiplicity"
