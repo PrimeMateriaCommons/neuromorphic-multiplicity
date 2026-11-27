@@ -1,8 +1,8 @@
 # Engineering Master Plan: Production-Grade Benchmark Test Suite & Automated CI/CD Reporting for Neuromorphic Multiplicity
 
-- **Subsystem Target**: [`/run/media/multiplic/AGI/prismagi/mount/ROUTERS/neuromorphic-multiplicity`](file:///run/media/multiplic/AGI/prismagi/mount/ROUTERS/neuromorphic-multiplicity)
+- **Subsystem Target**: [`/run/media/multiplic/AGI/prismagi/mount/SUBSYSTEMS/neuromorphic-multiplicity`](file:///run/media/multiplic/AGI/prismagi/mount/SUBSYSTEMS/neuromorphic-multiplicity)
 - **Reference Subsystem**: [`/run/media/multiplic/AGI/prismagi/mount/SUBSYSTEMS/kuramoto-protocol-r3`](file:///run/media/multiplic/AGI/prismagi/mount/SUBSYSTEMS/kuramoto-protocol-r3)
-- **Governing ADR**: [`ADR-0001: Production-Grade Benchmark Test Suite, Paired Reporting, and CI/CD Governance`](file:///run/media/multiplic/AGI/prismagi/mount/ROUTERS/neuromorphic-multiplicity/docs/adr/ADR-0001-production-benchmark-test-suite-and-ci.md)
+- **Governing ADR**: [`ADR-0001: Production-Grade Benchmark Test Suite, Paired Reporting, and CI/CD Governance`](file:///run/media/multiplic/AGI/prismagi/mount/SUBSYSTEMS/neuromorphic-multiplicity/docs/adr/ADR-0001-production-benchmark-test-suite-and-ci.md)
 - **Toolchains**: Lean 4 (`v4.32.2`), LexLean (`1.2` / `spec: lexlean/project/1`), PrismPM (`0.5.0`), Python (`3.10+`), NumPy (`2.x`)
 - **Document ID**: `PLAN-NEUROMORPHIC-BENCHMARK-2026.11`
 - **Current Status**: `Draft / Ready for Implementation`

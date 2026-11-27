@@ -208,7 +208,7 @@ def generate_markdown_test_report(data: dict) -> str:
         f"- **Execution Timestamp**: `{data['timestamp']}`",
         f"- **Final Verdict**: **{data['final_verdict']}**",
         f"- **Total Duration**: `{data['total_duration_ms']:.2f} ms`",
-        f"- **Governing ADR**: [`{data['governing_adr']}`](file:///run/media/multiplic/AGI/prismagi/mount/ROUTERS/neuromorphic-multiplicity/{data['governing_adr']})",
+        f"- **Governing ADR**: [`{data['governing_adr']}`](file:///run/media/multiplic/AGI/prismagi/mount/SUBSYSTEMS/neuromorphic-multiplicity/{data['governing_adr']})",
         f"- **Lean Toolchain**: `{data['toolchain']}`",
         "",
         "## Verification Planes Summary",

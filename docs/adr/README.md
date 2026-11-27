@@ -14,4 +14,4 @@ All ADRs in this directory are governed by strict verification criteria enforced
 
 | ADR | Title | Workstream | Gate | Status | Locked SHA-256 Digest |
 |---|---|---|---|---|---|
-| [**ADR-0001**](file:///run/media/multiplic/AGI/prismagi/mount/ROUTERS/neuromorphic-multiplicity/docs/adr/ADR-0001-production-benchmark-test-suite-and-ci.md) | Adopt production-grade benchmark test suite with automated paired reporting and CI/CD integration | A | TRR | `Accepted` | *See accepted_hashes.json* |
+| [**ADR-0001**](file:///run/media/multiplic/AGI/prismagi/mount/SUBSYSTEMS/neuromorphic-multiplicity/docs/adr/ADR-0001-production-benchmark-test-suite-and-ci.md) | Adopt production-grade benchmark test suite with automated paired reporting and CI/CD integration | A | TRR | `Accepted` | *See accepted_hashes.json* |

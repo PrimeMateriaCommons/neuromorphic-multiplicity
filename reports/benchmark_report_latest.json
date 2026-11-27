@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-11-24T20:02:53.956812+00:00",
+  "timestamp": "2026-11-27T11:04:55.925911+00:00",
   "final_verdict": "PASSED",
-  "total_duration_ms": 203.17,
+  "total_duration_ms": 278.42,
   "governing_adr": "ADR-0001 (Adopt production-grade benchmark test suite)",
   "toolchain": "Lean 4 v4.32.2 | LexLean 1.2 | PrismPM 0.5.0 | NumPy 2.5.4",
   "suites": [
@@ -9,38 +9,38 @@
       "id": "BENCH-01",
       "name": "Max-Plus Tropical ACS Routing Throughput & Energy Scaling",
       "status": "PASSED",
-      "duration_ms": 37.56,
-      "key_metric": "Peak throughput = 43,826,852 ops/sec, Energy ratio = 31.0x vs FP32",
+      "duration_ms": 43.39,
+      "key_metric": "Peak throughput = 37,463,738 ops/sec, Energy ratio = 31.0x vs FP32",
       "diagnostic": "Verified tropical ACS scaling across 4 scales up to N=1,000,000; dynamic energy bound <= 0.1 pJ strictly holds.",
       "evaluations": [
         {
           "n_operations": 1000,
-          "duration_ms": 0.134,
-          "throughput_ops_sec": 7466588.26,
+          "duration_ms": 0.274,
+          "throughput_ops_sec": 3650327.65,
           "energy_consumption_pj": 100.0,
           "fp32_baseline_energy_pj": 3100.0,
           "energy_efficiency_gain": "31.0x"
         },
         {
           "n_operations": 10000,
-          "duration_ms": 0.44,
-          "throughput_ops_sec": 22703690.77,
+          "duration_ms": 0.427,
+          "throughput_ops_sec": 23421014.46,
           "energy_consumption_pj": 1000.0,
           "fp32_baseline_energy_pj": 31000.0,
           "energy_efficiency_gain": "31.0x"
         },
         {
           "n_operations": 100000,
-          "duration_ms": 2.45,
-          "throughput_ops_sec": 40817225.97,
+          "duration_ms": 3.125,
+          "throughput_ops_sec": 32003482.01,
           "energy_consumption_pj": 10000.0,
           "fp32_baseline_energy_pj": 310000.0,
           "energy_efficiency_gain": "31.0x"
         },
         {
           "n_operations": 1000000,
-          "duration_ms": 22.817,
-          "throughput_ops_sec": 43826852.01,
+          "duration_ms": 26.692,
+          "throughput_ops_sec": 37463737.93,
           "energy_consumption_pj": 100000.0,
           "fp32_baseline_energy_pj": 3100000.0,
           "energy_efficiency_gain": "31.0x"
@@ -51,8 +51,8 @@
       "id": "BENCH-02",
       "name": "Polyhedral Convex Partitioning & Chamber Routing Invariance",
       "status": "PASSED",
-      "duration_ms": 151.49,
-      "key_metric": "Throughput = 660,101 vectors/sec, Active chambers = 8/16",
+      "duration_ms": 218.44,
+      "key_metric": "Throughput = 457,791 vectors/sec, Active chambers = 8/16",
       "diagnostic": "Evaluated 100,000 vectors across 16 polyhedral chambers; deterministic routing invariant holds without softmax drift.",
       "active_chambers": 8
     },
@@ -60,8 +60,8 @@
       "id": "BENCH-03",
       "name": "Phase Mirror Dissonance (PMD) & RefusalHalt Interlock Scaling",
       "status": "PASSED",
-      "duration_ms": 10.22,
-      "key_metric": "Throughput = 97,879,011 transitions/sec, Latency = 0.010 \u00b5s/check",
+      "duration_ms": 12.22,
+      "key_metric": "Throughput = 81,812,058 transitions/sec, Latency = 0.012 \u00b5s/check",
       "diagnostic": "Audited 1,000,000 transitions; zero false negatives (0); instantaneous RefusalHalt fail-closed trigger verified.",
       "false_negatives": 0,
       "false_positives": 0
@@ -70,7 +70,7 @@
       "id": "BENCH-04",
       "name": "Prime-Factorized State Space & Goldilocks Field Encoding Density",
       "status": "PASSED",
-      "duration_ms": 2.1,
+      "duration_ms": 1.93,
       "key_metric": "Audited 10,000 profiles, Goldilocks field collisions = 0",
       "diagnostic": "Tested 10,000 neuron profiles in F_p (p=2^64-2^32+1); zero collisions and zero overflow.",
       "collisions": 0

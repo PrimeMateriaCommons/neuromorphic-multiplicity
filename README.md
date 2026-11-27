@@ -10,13 +10,13 @@
 
 Formal interactive theorem specification, symbolic invariant verification, high-scale numerical stress benchmarking, and automated continuous delivery for the **Neuromorphic Multiplicity** router subsystem. Authored in **LexLean Language 1.2** with full **Lean 4 kernel** reflexivity (`decide{}`) and published into certified Holo models via **PrismPM 0.5.0**.
 
-- **Subsystem Target**: [`/run/media/multiplic/AGI/prismagi/mount/ROUTERS/neuromorphic-multiplicity`](file:///run/media/multiplic/AGI/prismagi/mount/ROUTERS/neuromorphic-multiplicity)
-- **Source Corpus**: [`Neuromorphic Multiplicity.md`](file:///run/media/multiplic/AGI/prismagi/mount/ROUTERS/neuromorphic-multiplicity/Neuromorphic%20Multiplicity.md)
-- **LexLean Formal Stratum**: [`src/NeuromorphicMultiplicity.lex.tex`](file:///run/media/multiplic/AGI/prismagi/mount/ROUTERS/neuromorphic-multiplicity/src/NeuromorphicMultiplicity.lex.tex)
-- **Formal Proofs**: [`proof/NeuromorphicInvariants.lean`](file:///run/media/multiplic/AGI/prismagi/mount/ROUTERS/neuromorphic-multiplicity/proof/NeuromorphicInvariants.lean)
+- **Subsystem Target**: [`/run/media/multiplic/AGI/prismagi/mount/SUBSYSTEMS/neuromorphic-multiplicity`](file:///run/media/multiplic/AGI/prismagi/mount/SUBSYSTEMS/neuromorphic-multiplicity)
+- **Source Corpus**: [`Neuromorphic Multiplicity.md`](file:///run/media/multiplic/AGI/prismagi/mount/SUBSYSTEMS/neuromorphic-multiplicity/Neuromorphic%20Multiplicity.md)
+- **LexLean Formal Stratum**: [`src/NeuromorphicMultiplicity.lex.tex`](file:///run/media/multiplic/AGI/prismagi/mount/SUBSYSTEMS/neuromorphic-multiplicity/src/NeuromorphicMultiplicity.lex.tex)
+- **Formal Proofs**: [`proof/NeuromorphicInvariants.lean`](file:///run/media/multiplic/AGI/prismagi/mount/SUBSYSTEMS/neuromorphic-multiplicity/proof/NeuromorphicInvariants.lean)
 - **Reference Architecture**: [`/run/media/multiplic/AGI/prismagi/mount/SUBSYSTEMS/kuramoto-protocol-r3`](file:///run/media/multiplic/AGI/prismagi/mount/SUBSYSTEMS/kuramoto-protocol-r3)
-- **Governing Architecture Decision**: [ADR-0001: Production-Grade Benchmark Test Suite and CI/CD Governance](file:///run/media/multiplic/AGI/prismagi/mount/ROUTERS/neuromorphic-multiplicity/docs/adr/ADR-0001-production-benchmark-test-suite-and-ci.md)
-- **Master Engineering Plan**: [PLAN-benchmark-test-suite-and-ci.md](file:///run/media/multiplic/AGI/prismagi/mount/ROUTERS/neuromorphic-multiplicity/docs/PLAN-benchmark-test-suite-and-ci.md)
+- **Governing Architecture Decision**: [ADR-0001: Production-Grade Benchmark Test Suite and CI/CD Governance](file:///run/media/multiplic/AGI/prismagi/mount/SUBSYSTEMS/neuromorphic-multiplicity/docs/adr/ADR-0001-production-benchmark-test-suite-and-ci.md)
+- **Master Engineering Plan**: [PLAN-benchmark-test-suite-and-ci.md](file:///run/media/multiplic/AGI/prismagi/mount/SUBSYSTEMS/neuromorphic-multiplicity/docs/PLAN-benchmark-test-suite-and-ci.md)
 - **PrismPM Immutable Release Hash**: `437602568963ffc5b02d01c3042f0c9db1b1e87f23dfeacb0507b2873c0db3ca`
 - **Semantic Snapshot ID**: `ae976d5d50004fe1b4c8de069c73c5724a16bbf99f0008d518b2e99240f7f95d`
 
@@ -91,12 +91,12 @@ All architectural decisions are append-only and cryptographically locked in `doc
 
 | ADR | Title | Gate | Status | Epistemic Basis | Locked SHA-256 Digest |
 |---|---|---|---|---|---|
-| [**ADR-0001**](file:///run/media/multiplic/AGI/prismagi/mount/ROUTERS/neuromorphic-multiplicity/docs/adr/ADR-0001-production-benchmark-test-suite-and-ci.md) | Adopt production-grade benchmark test suite with automated paired reporting and CI/CD integration | TRR | `Accepted` | `MEASURED: 4, MODEL: 4, FRONTIER: 1` | `daaf8197607bb5eb5b5b006fa6f23e793f032b028f6439c6191128f9246c9664` |
+| [**ADR-0001**](file:///run/media/multiplic/AGI/prismagi/mount/SUBSYSTEMS/neuromorphic-multiplicity/docs/adr/ADR-0001-production-benchmark-test-suite-and-ci.md) | Adopt production-grade benchmark test suite with automated paired reporting and CI/CD integration | TRR | `Accepted` | `MEASURED: 4, MODEL: 4, FRONTIER: 1` | `daaf8197607bb5eb5b5b006fa6f23e793f032b028f6439c6191128f9246c9664` |
 
 ### Toolchain & Platform Release Lock
 
-- **Lean Toolchain**: `leanprover/lean4:v4.32.2` pinned in [`lean-toolchain`](file:///run/media/multiplic/AGI/prismagi/mount/ROUTERS/neuromorphic-multiplicity/lean-toolchain).
-- **Compiler Semantics**: LexLean Language `1.2` (`spec: lexlean/project/1`) locked in [`lexlean.lock`](file:///run/media/multiplic/AGI/prismagi/mount/ROUTERS/neuromorphic-multiplicity/lexlean.lock) (`spec: lexlean/lock/2`).
+- **Lean Toolchain**: `leanprover/lean4:v4.32.2` pinned in [`lean-toolchain`](file:///run/media/multiplic/AGI/prismagi/mount/SUBSYSTEMS/neuromorphic-multiplicity/lean-toolchain).
+- **Compiler Semantics**: LexLean Language `1.2` (`spec: lexlean/project/1`) locked in [`lexlean.lock`](file:///run/media/multiplic/AGI/prismagi/mount/SUBSYSTEMS/neuromorphic-multiplicity/lexlean.lock) (`spec: lexlean/lock/2`).
 - **PrismPM Platform Build**: Published immutable Holo release:
   $$\text{Release Hash: } \mathbf{437602568963ffc5b02d01c3042f0c9db1b1e87f23dfeacb0507b2873c0db3ca}$$
 - **Semantic Snapshot Digest**: `ae976d5d50004fe1b4c8de069c73c5724a16bbf99f0008d518b2e99240f7f95d`.
@@ -309,7 +309,7 @@ prismpm build
 
 ## 7. Automated Reports & Telemetry Links
 
-- Latest Benchmark Report: [`reports/BENCHMARK_REPORT_LATEST.md`](file:///run/media/multiplic/AGI/prismagi/mount/ROUTERS/neuromorphic-multiplicity/reports/BENCHMARK_REPORT_LATEST.md)
-- Latest Benchmark Telemetry: [`reports/benchmark_report_latest.json`](file:///run/media/multiplic/AGI/prismagi/mount/ROUTERS/neuromorphic-multiplicity/reports/benchmark_report_latest.json)
-- Latest Test Execution Report: [`reports/TEST_REPORT_LATEST.md`](file:///run/media/multiplic/AGI/prismagi/mount/ROUTERS/neuromorphic-multiplicity/reports/TEST_REPORT_LATEST.md)
-- Latest Test Execution Telemetry: [`reports/test_report_latest.json`](file:///run/media/multiplic/AGI/prismagi/mount/ROUTERS/neuromorphic-multiplicity/reports/test_report_latest.json)
+- Latest Benchmark Report: [`reports/BENCHMARK_REPORT_LATEST.md`](file:///run/media/multiplic/AGI/prismagi/mount/SUBSYSTEMS/neuromorphic-multiplicity/reports/BENCHMARK_REPORT_LATEST.md)
+- Latest Benchmark Telemetry: [`reports/benchmark_report_latest.json`](file:///run/media/multiplic/AGI/prismagi/mount/SUBSYSTEMS/neuromorphic-multiplicity/reports/benchmark_report_latest.json)
+- Latest Test Execution Report: [`reports/TEST_REPORT_LATEST.md`](file:///run/media/multiplic/AGI/prismagi/mount/SUBSYSTEMS/neuromorphic-multiplicity/reports/TEST_REPORT_LATEST.md)
+- Latest Test Execution Telemetry: [`reports/test_report_latest.json`](file:///run/media/multiplic/AGI/prismagi/mount/SUBSYSTEMS/neuromorphic-multiplicity/reports/test_report_latest.json)
